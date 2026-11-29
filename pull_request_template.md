@@ -14,9 +14,9 @@
 
 ## Related
 
-<!-- Issues this closes, ADRs it follows or adds. Delete if none. -->
-
-Closes #
+<!-- Team: the Linear task this closes (Fixes SHO-12).
+     Outside contributors: the GitHub issue this closes (Closes #12).
+     Also any ADR it follows or adds. Delete if none. -->
 
 ## Checklist
 
