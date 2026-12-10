@@ -20,6 +20,8 @@
 
 ## Checklist
 
+<!-- Delete the items that don't apply. -->
+
 - [ ] Tests added or updated
 - [ ] Docs updated, if behaviour changed
 - [ ] ADR written, if this is an architectural decision
